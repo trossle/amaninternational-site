@@ -530,28 +530,6 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
   <div class="belt-note gutter" style="background:#FFF6D6;padding-bottom:16px;margin-top:0">Example uses. Always test on your own material first.</div>
 </section>
 
-<!-- ENQUIRY -->
-<section class="enq gutter" id="enquiry">
-  <div class="wrap">
-    <div class="rv">
-      <span class="label">Bulk enquiry</span>
-      <h2>Tell us what you need.</h2>
-      <p class="lead">Fill this in and our team will call you back with prices and pack sizes.</p>
-    </div>
-    <form class="eform rv" id="eform" novalidate>
-      <label class="f"><span>Your name *</span><input name="name" type="text" autocomplete="name" required maxlength="80"></label>
-      <label class="f"><span>Mobile number *</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20"></label>
-      <label class="f"><span>City</span><input name="city" type="text" autocomplete="address-level2" maxlength="60"></label>
-      <label class="f"><span>I am a</span><select name="buyer"><option value="">Select</option><option>Shop owner</option><option>Distributor</option><option>Workshop</option><option>Exporter</option></select></label>
-      <label class="f"><span>Product</span><select name="product"><option value="">Select</option><option>Super Bond 502</option><option>QFix 302</option><option>Flexo Bond 743</option><option>A-1 Bond</option><option>MX Bond</option><option>More than one product</option><option>Not sure yet</option></select></label>
-      <label class="f"><span>Monthly quantity</span><select name="quantity"><option value="">Select</option><option>Up to 500 pieces</option><option>500 to 2,000 pieces</option><option>2,000 to 10,000 pieces</option><option>More than 10,000 pieces</option></select></label>
-      <label class="f wide"><span>Message</span><textarea name="message" rows="3" maxlength="600"></textarea></label>
-      <label class="hp" aria-hidden="true">Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label>
-      <div class="f wide act"><button class="pill solid" type="submit" id="esend">Send enquiry</button><p class="emsg" id="emsg" role="status" aria-live="polite"></p></div>
-    </form>
-  </div>
-</section>
-
 <!-- FEATURES TABLE -->
 <section class="table gutter" id="features">
   <div class="thead rv">
@@ -578,6 +556,28 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
       <div class="step"><span class="n">02</span><div><h3>Get the price list and pack sizes</h3><p>Standard 20 g bottles, and 10 to 100 g bulk packs on order. Customised packaging is available.</p></div></div>
       <div class="step"><span class="n">03</span><div><h3>We dispatch your order</h3><p>Shipped by road, cargo, air or sea. Pay by bank transfer, RTGS, cheque, card or online.</p></div></div>
     </div>
+  </div>
+</section>
+
+<!-- ENQUIRY -->
+<section class="enq gutter" id="enquiry">
+  <div class="wrap">
+    <div class="rv">
+      <span class="label">Bulk enquiry</span>
+      <h2>Tell us what you need.</h2>
+      <p class="lead">Fill this in and our team will call you back with prices and pack sizes.</p>
+    </div>
+    <form class="eform rv" id="eform" novalidate>
+      <label class="f"><span>Your name *</span><input name="name" type="text" autocomplete="name" required maxlength="80"></label>
+      <label class="f"><span>Mobile number *</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20"></label>
+      <label class="f"><span>City</span><input name="city" type="text" autocomplete="address-level2" maxlength="60"></label>
+      <label class="f"><span>I am a</span><select name="buyer"><option value="">Select</option><option>Shop owner</option><option>Distributor</option><option>Workshop</option><option>Exporter</option></select></label>
+      <label class="f"><span>Product</span><select name="product"><option value="">Select</option><option>Super Bond 502</option><option>QFix 302</option><option>Flexo Bond 743</option><option>A-1 Bond</option><option>MX Bond</option><option>More than one product</option><option>Not sure yet</option></select></label>
+      <label class="f"><span>Monthly quantity</span><select name="quantity"><option value="">Select</option><option>Up to 500 pieces</option><option>500 to 2,000 pieces</option><option>2,000 to 10,000 pieces</option><option>More than 10,000 pieces</option></select></label>
+      <label class="f wide"><span>Message</span><textarea name="message" rows="3" maxlength="600"></textarea></label>
+      <label class="hp" aria-hidden="true">Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label>
+      <div class="f wide act"><button class="pill solid" type="submit" id="esend">Send enquiry</button><p class="emsg" id="emsg" role="status" aria-live="polite"></p></div>
+    </form>
   </div>
 </section>
 
