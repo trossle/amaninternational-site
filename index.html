@@ -760,9 +760,9 @@ f.addEventListener('submit',function(e){e.preventDefault();var d={};new FormData
  m.className='emsg';
  if(d.name.length<2){m.textContent='Please enter your name.';m.classList.add('bad');f.elements.name.focus();return}
  if(d.phone.replace(/\D/g,'').length<10){m.textContent='Please enter a 10-digit mobile number.';m.classList.add('bad');f.elements.phone.focus();return}
- if(!''){window.open(wa(d),'_blank','noopener');m.textContent='Opening WhatsApp with your enquiry.';m.classList.add('good');return}
+ if(!'https://aman-lead-relay.vercel.app/api/lead'){window.open(wa(d),'_blank','noopener');m.textContent='Opening WhatsApp with your enquiry.';m.classList.add('good');return}
  b.disabled=true;b.textContent='Sending…';m.textContent='';
- fetch('',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json().then(function(j){return r.ok&&j.ok})}).catch(function(){return false}).then(function(ok){
+ fetch('https://aman-lead-relay.vercel.app/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json().then(function(j){return r.ok&&j.ok})}).catch(function(){return false}).then(function(ok){
   b.disabled=false;b.textContent='Send enquiry';
   if(ok){f.reset();m.textContent='Enquiry sent. Our team will call you back.';m.classList.add('good')}
   else{m.innerHTML='We could not send that just now. <a href="'+wa(d)+'" target="_blank" rel="noopener">Send it on WhatsApp instead</a>.';m.classList.add('bad')}
