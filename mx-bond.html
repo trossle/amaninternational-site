@@ -418,6 +418,27 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .term .ic.pimg{background:#fff;overflow:hidden;padding:4px;width:56px;height:56px;border-radius:14px;flex:none}.term .ic.pimg img{width:100%;height:100%;object-fit:contain;display:block}
 .term b em{font-style:normal;color:#FFD21F;margin-left:8px;font-size:.86em}
 .price .big small{font-size:.22em}
+/* ---------- phone polish ---------- */
+.burger{display:none;position:relative}
+.burger summary{list-style:none;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.28);display:grid;place-items:center;cursor:pointer;color:#fff}
+.burger summary::-webkit-details-marker{display:none}
+.burger summary svg{width:20px;height:20px}
+.burger .bpanel{position:absolute;right:0;top:54px;min-width:230px;max-width:calc(100vw - 32px);padding:10px;border-radius:18px;background:rgba(8,22,56,.97);border:1px solid rgba(255,255,255,.16);display:flex;flex-direction:column;box-shadow:0 30px 60px rgba(0,0,0,.5);z-index:60}
+.burger .bpanel a{padding:13px 14px;border-radius:12px;font-weight:700;color:#fff;font-size:15px}
+.burger .bpanel a:active{background:rgba(255,255,255,.08)}
+@media (max-width:860px){.burger{display:block}}
+@media (max-width:760px){
+.label,.card small,.plate small,.crumb,th,dt,.cardx small,form label>span,.gal figcaption{font-size:12px}
+.fgrid a{padding:9px 0;margin:0}
+.fgrid p{margin:0 0 10px}
+.crumb a{display:inline-block;padding:12px 0}
+.cardx p a,.tags a,.chips a,.utab td a{display:inline-block;padding:9px 0}
+.brand{padding-block:6px}
+.dots{gap:0}
+.dots button{box-sizing:content-box;padding:18px 5px;background-clip:content-box}
+.footfl{display:none}
+}
+
 .fgrid{grid-template-columns:repeat(5,minmax(0,1fr))}
 @media (max-width:760px){.fgrid{grid-template-columns:1fr 1fr}}
 a.term{color:inherit;text-decoration:none;transition:transform .3s var(--ease),border-color .3s}a.term:hover{transform:translateX(4px);border-color:rgba(255,210,31,.6)}
@@ -508,7 +529,7 @@ a.cardx:hover{transform:translateY(-4px)}
   <div class="navcta">
     <a class="pill ghost" href="tel:+916378648789">+91 63786 48789</a>
     <a class="pill solid" href="contact.html#enquiry">Get bulk quote</a>
-  </div>
+  <details class="burger"><summary aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div class="bpanel"><a href="uses.html">Uses</a><a href="why-choose-us.html">Why choose us</a><a href="how-to-order.html">How to order</a><a href="index.html#pricing">Products</a><a href="contact.html">Contact</a><a href="tel:+916378648789">Call +91 63786 48789</a></div></details></div>
 </header>
 <main id="top">
 <section class="ph gutter"><nav class="crumb" aria-label="Breadcrumb"><a href="index.html">Home</a> / <a href="index.html#pricing">Products</a></nav><span class="label">MX Bond</span><h1>MX Bond</h1><p>An instant adhesive for metal, stone, leather, flex, wood and rubber.</p></section>
@@ -543,5 +564,6 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 
 })();</script>
+<style>@media (max-width:760px){.spec dt,.utab th,.cardx small,.eform .f>span,.belt-note{font-size:12px}.pill,.copy .row .pill{padding:13px 16px;font-size:12px}}</style><script>document.querySelectorAll('.burger a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').removeAttribute('open')})});document.addEventListener('click',function(e){var d=document.querySelector('.burger[open]');if(d&&!d.contains(e.target))d.removeAttribute('open')});</script>
 </body>
 </html>
