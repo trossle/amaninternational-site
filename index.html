@@ -411,6 +411,16 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .term .ic.pimg{background:#fff;overflow:hidden;padding:4px;width:56px;height:56px;border-radius:14px;flex:none}.term .ic.pimg img{width:100%;height:100%;object-fit:contain;display:block}
 .term b em{font-style:normal;color:#FFD21F;margin-left:8px;font-size:.86em}
 .price .big small{font-size:.22em}
+/* ---- performance: drop the costliest effects, pause what is off screen ---- */
+.grain{display:none!important}
+.card,.term,.fl .card,.plate{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.card{background:rgba(7,24,62,.9)}.term{background:rgba(6,22,56,.72)}
+.nav.solid{background:rgba(7,29,71,.96);backdrop-filter:none;-webkit-backdrop-filter:none}
+.word span,.word span.out,.word span.pre,.fl,.fl.hide{filter:none!important}
+.prod{will-change:transform}
+.prod .st{filter:none}.prod .st.on{filter:drop-shadow(-14px 28px 22px rgba(3,14,40,.5))}
+.offscreen,.offscreen *,.offscreen *::before,.offscreen *::after{animation-play-state:paused!important}
+.table,.gal,.steps,.enq,.price{content-visibility:auto;contain-intrinsic-size:auto 900px}
 a.term{color:inherit;text-decoration:none;transition:transform .3s var(--ease),border-color .3s}a.term:hover{transform:translateX(4px);border-color:rgba(255,210,31,.6)}
 .enq{position:relative;scroll-margin-top:60px;padding-block:70px 90px;background:#FFF6D6;color:#0F2F63}
 .enq .wrap{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:start}
@@ -534,7 +544,7 @@ a.term{color:inherit;text-decoration:none;transition:transform .3s var(--ease),b
 <!-- FEATURES TABLE -->
 <section class="table gutter" id="features">
   <div class="thead rv">
-    <span class="label">Why buyers choose Aman</span>
+    <span class="label">Why buyers choose us</span>
     <h2>A maker you can check.</h2>
     <p>Certified, registered and in the adhesive business since 2005.</p>
   </div>
@@ -728,6 +738,14 @@ hero.addEventListener('pointermove',e=>{
 const ck=document.getElementById('clock');
 // start
 go(0);restart();
+// pause work that is off screen
+(function(){var h=document.getElementById('hero'),secs=[h,document.getElementById('conveyor'),document.querySelector('.foot')];
+ var io2=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('offscreen',!e.isIntersecting);
+  if(e.target===h){if(e.isIntersecting){restart()}else{clearInterval(timer)}}})},{rootMargin:'120px'});
+ secs.forEach(function(x){if(x)io2.observe(x)});
+ document.addEventListener('visibilitychange',function(){if(document.hidden){clearInterval(timer)}else if(!h.classList.contains('offscreen')){restart()}});
+})();
+
 
 // nav
 const nav=document.getElementById('nav');
