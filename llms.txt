@@ -3,11 +3,11 @@
 > Manufacturer of instant adhesives since 2005. ISO 9001:2015 certified, GST and IEC registered. Supplies shops, distributors, workshops and exporters, with bulk packs made on order.
 
 ## Products
-- [Super Bond 502](https://amaninternational.in/super-bond-502.html): A flex grade instant adhesive, specially developed for industrial purpose. Used on metal, plastic, wood, rubber, leather, flex, stone and footwear.
-- [QFix 302](https://amaninternational.in/qfix-302.html): A general purpose instant adhesive for flex, metal, plastic, glass, wood and rubber. Used on flex, metal, plastic, glass, wood and rubber.
-- [Flexo Bond 743](https://amaninternational.in/flexo-bond-743.html): A premium quality single component instant bonding adhesive, exclusively packed for industrial use. Used on flex and industrial jobs.
-- [A-1 Bond](https://amaninternational.in/a-1-bond.html): Super fast, super strong instant adhesive.
-- [MX Bond](https://amaninternational.in/mx-bond.html): An instant adhesive for metal, stone, leather, flex, wood and rubber. Used on metal, stone, leather, flex, wood and rubber.
+- [Super Bond 502](https://amaninternational.in/super-bond-502.html): A flex grade instant adhesive, specially developed for industrial purpose. Used on metal, plastic, wood, rubber, leather, flex, stone and footwear. Sets from 1 second depending on the material, full strength in 24 hours, viscosity 2 to 5 cps, heat limit 90°C, shelf life 3 to 6 months below 20°C, 10 to 50 g packs. [Data sheet](https://amaninternational.in/data-sheet-super-bond-502.pdf)
+- [QFix 302](https://amaninternational.in/qfix-302.html): A general purpose instant adhesive for flex, metal, plastic, glass, wood and rubber. Used on flex, metal, plastic, glass, wood and rubber. Sets from 1 second depending on the material, full strength in 24 hours, viscosity 2 to 5 cps, heat limit 90°C, shelf life 6 months below 20°C, 10 to 50 g packs. [Data sheet](https://amaninternational.in/data-sheet-qfix-302.pdf)
+- [Flexo Bond 743](https://amaninternational.in/flexo-bond-743.html): A premium quality single component instant bonding adhesive, exclusively packed for industrial use. Used on flex and industrial jobs. Sets from 1 second depending on the material, full strength in 24 hours, viscosity 2 to 5 cps, heat limit 90°C, shelf life 6 months below 20°C, 10 to 50 g packs. [Data sheet](https://amaninternational.in/data-sheet-flexo-bond-743.pdf)
+- [A-1 Bond](https://amaninternational.in/a-1-bond.html): Super fast, super strong instant adhesive. Sets from 1 second depending on the material, full strength in 24 hours, viscosity 2 to 5 cps, heat limit 90°C, shelf life 2 to 6 months below 20°C, 10 to 50 g packs. [Data sheet](https://amaninternational.in/data-sheet-a-1-bond.pdf)
+- [MX Bond](https://amaninternational.in/mx-bond.html): An instant adhesive for metal, stone, leather, flex, wood and rubber. Used on metal, stone, leather, flex, wood and rubber. Sets from 1 second depending on the material, full strength in 24 hours, viscosity 2 to 5 cps, heat limit 90°C, shelf life 2 to 3 months below 20°C, 10 to 50 g packs. [Data sheet](https://amaninternational.in/data-sheet-mx-bond.pdf)
 
 ## Which adhesive for which material
 - [Adhesive for footwear](https://amaninternational.in/adhesive-for-footwear.html): for shoe soles, sandals and other footwear repairs.
@@ -23,6 +23,7 @@
 ## Company
 - [Why choose us](https://amaninternational.in/why-choose-us.html): certifications, facilities and company facts.
 - [How to order](https://amaninternational.in/how-to-order.html): the three steps, payment modes and shipment modes.
+- [हिंदी में जानकारी (Hindi page)](https://amaninternational.in/hindi.html): Products, uses, how to apply, safety and how to order in bulk, in Hindi.
 - [Uses](https://amaninternational.in/uses.html): photos and a product-to-material table.
 - [502 glue](https://amaninternational.in/502-glue.html): what 502 glue is, and Super Bond 502.
 - [Flex pasting solution](https://amaninternational.in/flex-pasting-solution.html): adhesives for joining flex banners and how to make the joint.
