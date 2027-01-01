@@ -2,6 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4N3C8X3XEH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-4N3C8X3XEH',{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
+<script defer src="track.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
@@ -561,7 +565,7 @@ a.cardx:hover{transform:translateY(-4px)}
     <div><h6 class="label">Adhesive for</h6><a href="adhesive-for-footwear.html">Footwear</a><a href="adhesive-for-flex.html">Flex</a><a href="adhesive-for-wood.html">Wood</a><a href="adhesive-for-rubber.html">Rubber</a><a href="adhesive-for-metal.html">Metal</a><a href="adhesive-for-leather.html">Leather</a><a href="adhesive-for-plastic.html">Plastic</a><a href="adhesive-for-stone.html">Stone</a><a href="adhesive-for-glass.html">Glass</a></div>
     <div><h6 class="label">Follow</h6><a href="https://www.instagram.com/amaninternational" target="_blank" rel="noopener">Instagram</a><a href="https://amaninternational.in" target="_blank" rel="noopener">amaninternational.in</a></div>
   </div>
-  <div class="copyr"><span>© 2026 Aman International</span><span>GSTIN 08AEPPG9058K1ZT · IEC 1306015189</span></div>
+  <div class="copyr"><span>© 2026 Aman International</span><span><a href="privacy.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Privacy</a></span><span>GSTIN 08AEPPG9058K1ZT · IEC 1306015189</span></div>
 </footer>
 </main>
 <script>(function(){
@@ -583,8 +587,8 @@ f.addEventListener('submit',function(e){e.preventDefault();var d={};new FormData
  b.disabled=true;b.textContent='Sending…';m.textContent='';
  fetch('https://aman-lead-relay.vercel.app/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json().then(function(j){return r.ok&&j.ok})}).catch(function(){return false}).then(function(ok){
   b.disabled=false;b.textContent='Send enquiry';
-  if(ok){f.reset();m.textContent='Enquiry sent. Our team will call you back.';m.classList.add('good')}
-  else{m.innerHTML='We could not send that just now. <a href="'+wa(d)+'" target="_blank" rel="noopener">Send it on WhatsApp instead</a>.';m.classList.add('bad')}
+  if(ok){if(window.gtag)gtag('event','generate_lead',{lead_source:'website form'});f.reset();m.textContent='Enquiry sent. Our team will call you back.';m.classList.add('good')}
+  else{m.innerHTML='We could not send that just now. <a href="https://wa.me/916378648789" target="_blank" rel="noopener">Send it on WhatsApp instead</a>.';m.querySelector('a').addEventListener('click',function(e){e.preventDefault();window.open(wa(d),'_blank','noopener')});m.classList.add('bad')}
  })})})();
 
 })();</script>
