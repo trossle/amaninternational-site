@@ -577,6 +577,25 @@ a.term{color:inherit;text-decoration:none;transition:transform .3s var(--ease),b
 
 <section class="gal gutter"><div class="thead rv"><span class="label">In use</span><h2>Use it on.</h2></div><div class="ggrid"><figure class="rv" style="transition-delay:0ms"><img src="img-use_shoe.webp" alt="Glue being applied to a shoe sole" loading="lazy"><figcaption>Footwear</figcaption></figure><figure class="rv" style="transition-delay:90ms"><img src="img-use_wood.webp" alt="Glue being applied to a wooden moulding" loading="lazy"><figcaption>Wood</figcaption></figure><figure class="rv" style="transition-delay:180ms"><img src="img-use_rubber.webp" alt="Glue bonding a rubber gasket to steel" loading="lazy"><figcaption>Rubber</figcaption></figure><figure class="rv" style="transition-delay:270ms"><img src="img-use_plastic.webp" alt="Glue repairing a cracked plastic part" loading="lazy"><figcaption>Plastic</figcaption></figure></div></section>
 
+<!-- REEL -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi&text=%E0%A4%8F%E0%A4%95%20%E0%A4%AC%E0%A5%82%E0%A4%81%E0%A4%A6.%20%E0%A4%AE%E0%A4%9C%E0%A4%BC%E0%A4%AC%E0%A5%82%E0%A4%A4%20%E0%A4%AA%E0%A4%95%E0%A4%A1%E0%A4%BC.&display=swap">
+<section class="reel gutter" id="reel">
+  <div class="wrap">
+    <div class="rv">
+      <span class="label">Watch it work</span>
+      <h2><span lang="hi">एक बूँद. मज़बूत पकड़.</span></h2>
+      <p class="lead">See one drop on a shoe, a plastic part and more in 23 seconds. In Hindi, with sound.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="pill solid" href="https://wa.me/916378648789?text=Hello%2C%20I%20saw%20your%20video.%20Please%20send%20me%20the%20rate%20list." target="_blank" rel="noopener">Ask for the rate list</a></div>
+    </div>
+    <div class="rframe rv">
+      <video id="reelv" src="reel-ek-boond.mp4" poster="reel-ek-boond.webp" width="1080" height="1920" preload="none" playsinline aria-label="Aman International video: one drop, strong grip, in Hindi"></video>
+      <button class="rplay" id="rplay" type="button" aria-label="Play the video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.200v13.600L19 12z" fill="currentColor"/></svg></button>
+    </div>
+  </div>
+</section>
+<style>.reel{position:relative;padding-block:110px;background:linear-gradient(#0B2F6E,#08204d);color:var(--ink)}.reel .wrap{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:center}.reel h2{font-family:'Tiro Devanagari Hindi',var(--serif);font-weight:400;font-size:clamp(36px,4.8vw,66px);line-height:1.25;margin:14px 0 14px;text-wrap:balance}.reel .lead{color:var(--muted);line-height:1.6;max-width:40ch;margin:0 0 26px}.rframe{position:relative;width:min(100%,340px);aspect-ratio:9/16;margin-inline:auto;border-radius:28px;overflow:hidden;background:#061636;box-shadow:0 40px 70px -30px rgba(0,0,0,.7)}.rframe video{width:100%;height:100%;display:block;object-fit:cover}.rplay{position:absolute;inset:0;margin:auto;width:84px;height:84px;border:0;border-radius:50%;background:#FFD21F;color:#0B2F6E;display:grid;place-items:center;cursor:pointer;transition:transform .3s var(--ease)}.rplay:hover{transform:scale(1.06)}.rplay:focus-visible{outline:3px solid #fff;outline-offset:4px}.rplay svg{width:44px;height:44px}.rplay[hidden]{display:none}@media (max-width:900px){.reel{padding-block:80px}.reel .wrap{grid-template-columns:1fr;gap:36px}}@media (prefers-reduced-motion:reduce){.rplay{transition:none}}</style>
+<script>(function(){var v=document.getElementById('reelv'),b=document.getElementById('rplay'),n=0;b.addEventListener('click',function(){v.controls=true;b.hidden=true;var p=v.play();if(p&&p.catch)p.catch(function(){b.hidden=false});v.focus()});v.addEventListener('play',function(){b.hidden=true;if(!n&&window.gtag)gtag('event','reel_play',{reel:'Ek Boond'});n=1});v.addEventListener('ended',function(){v.controls=false;v.load();b.hidden=false})})();</script>
+
 <!-- STEPS -->
 <section class="steps gutter" id="start">
   <div class="wrap">
